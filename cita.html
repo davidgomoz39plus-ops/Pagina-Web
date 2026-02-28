@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cita Prèvia - Impuls Jove</title>
+    <meta name="description" content="Reserva la teva cita prèvia per als serveis d'orientació, salut i cultura d'Impuls Jove.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <span>📍 Institut Severo Ochoa, Esplugues de Llobregat</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo-container">
+                <svg class="logo-svg" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 15C12 15 18 12 25 15C32 12 38 15 38 15V38C38 38 32 35 25 38C18 35 12 38 12 38V15Z" stroke="#1e293b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M25 15V38" stroke="#1e293b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M25 5V12" stroke="#be185d" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M25 5L20 10M25 5L30 10" stroke="#be185d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="logo-text">IMPULS <span>JOVE</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="habitatge.html">Habitatge</a></li>
+                <li><a href="cultura.html">Cultura</a></li>
+                <li><a href="benestar.html">Benestar</a></li>
+                <li><a href="sostenibilitat.html">Sostenibilitat</a></li>
+                <li><a href="formacio.html">Formació</a></li>
+                <li><a href="cita.html" class="btn-nav">Demana Cita</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" style="background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1920&q=80');">
+        <div class="container hero-content">
+            <h1>Sol·licitud de Cita Prèvia</h1>
+            <p>Reserva el teu espai d'atenció personalitzada. Tria el dia i l'hora que millor s'adaptin a les teves necessitats.</p>
+        </div>
+    </header>
+
+    <div class="container" style="padding: 60px 24px;">
+        <div class="booking-container">
+            <h2 style="text-align: center; margin-bottom: 30px; color: var(--secondary);">Formulari de Reserva</h2>
+            <form>
+                <div class="form-group">
+                    <label for="name">Nom i Cognoms</label>
+                    <input type="text" id="name" name="name" required placeholder="El teu nom complet">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correu Electrònic</label>
+                    <input type="email" id="email" name="email" required placeholder="exemple@correu.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Servei Sol·licitat</label>
+                    <select id="service" name="service" required>
+                        <option value="" disabled selected>Selecciona un servei...</option>
+                        <option value="orientacio">Orientació Acadèmica</option>
+                        <option value="psicologia">Suport Psicològic</option>
+                        <option value="habitatge">Assessoria d'Habitatge</option>
+                        <option value="cultura">Reserva Buc d'Assaig</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Data Preferent</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Franja Horària</label>
+                    <select id="time" name="time" required>
+                        <option value="" disabled selected>Selecciona una hora...</option>
+                        <option value="matin">Matí (10:00 - 14:00)</option>
+                        <option value="tarda">Tarda (16:00 - 20:00)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Observacions (Opcional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Explica'ns breument què necessites..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Confirmar Sol·licitud</button>
+            </form>
+            <p style="margin-top: 20px; font-size: 0.9rem; color: var(--text-muted); text-align: center;">* Rebràs un correu de confirmació en les properes 24 hores.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h5>Impuls Jove</h5>
+                <p>Servei integral de joventut de l'Ajuntament d'Esplugues de Llobregat.</p>
+            </div>
+            <div class="footer-col">
+                <h5>Enllaços d'Interès</h5>
+                <ul>
+                    <li><a href="normativa.html">Normativa i Transparència</a></li>
+                    <li><a href="https://gencat.cat" target="_blank">Generalitat de Catalunya</a></li>
+                    <li><a href="https://sepe.es" target="_blank">SEPE</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Segueix-nos</h5>
+                <p>Instagram | Twitter | Facebook</p>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2024 Impuls Jove. Tots els drets reservats. Avís Legal | Política de Privacitat</p>
+        </div>
+    </footer>
+
+</body>
+</html>
